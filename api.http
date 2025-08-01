@@ -1,0 +1,5 @@
+@baseUrl = http://localhost:3005/api
+
+
+### GET TEST
+GET {{baseUrl}}/mcp
